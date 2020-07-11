@@ -9,3 +9,21 @@ Branch: `improve-render-cpu-perf`
 ## Improve how input commands work
 * A command should be tied to a combination of buttons (controller or keyboard)
 ## Implement practice mode
+Branch: `practice-mode`
+
+* From game selection scene, user may enter *chart viewer* mode.
+* From the chart viewer mode, user may set *practice mode* options and enter the *practice mode*.
+
+The chart viewer mode and the practice mode would be implemented using `Game`.
+(Devising a hierarchy scheme would be best, but it would take too much work...)
+
+The settings for the practice mode would be:
+* Toggle looping: disabled, always, on mission fail
+* Auto-restart on mission fail: disabled, enabled
+* Mission: One of the following
+  * Gauge at lest __%
+  * Score not less than __
+  * Grade not less than __ (actually aliases for the score condition)
+  * Miss count not more than __
+  * Miss+near count not more than __
+* Playback speed
