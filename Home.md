@@ -15,7 +15,6 @@ Branch: `practice-mode`
 * From the chart viewer mode, user may set *practice mode* options and enter the *practice mode*.
 
 The chart viewer mode and the practice mode would be implemented using `Game`.
-(Devising a hierarchy scheme would be best, but it would take too much work...)
 
 The settings for the practice mode would be:
 * Toggle looping: disabled, always, on mission fail
@@ -27,3 +26,12 @@ The settings for the practice mode would be:
   * Miss count not more than __
   * Miss+near count not more than __
 * Playback speed
+
+`Game` may be refactored into following hierarchical structure, although it may take too much work to actually do it:
+* `class BaseChartViewScene : public I...Tickable`: Contains logic for chart viewing.
+  * `class ChartViewScene : public BaseChartViewScene`: Contains logic for chart viewer mode.
+  * `class BaseGamePlayScene : public BaseChartViewScene`: The chart is being played real-time, and `gameplay.lua` is used for this scene.
+    * `class AutoPlayScene : public BaseGameScene`: The chart is not played by a player.
+    * `class GamePlayScene : public BaseGameScene`: The chart is played by a player.
+      * `class SPGameScene : public BaseGameScene`: For singleplay
+      * `class MPGameScene : public BaseGameScene`: For multiplay
