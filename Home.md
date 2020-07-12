@@ -35,3 +35,5 @@ The settings for the practice mode would be:
     * `class GamePlayScene : public BaseGameScene`: The chart is played by a player.
       * `class SPGameScene : public BaseGameScene`: For singleplay
       * `class MPGameScene : public BaseGameScene`: For multiplay
+After examining `Game.cpp`, I decided that implementing this was feasible, but the B/C would be still too high.
+Let's just use existing `Game` class.
