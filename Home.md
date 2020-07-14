@@ -31,3 +31,8 @@ Basic functionality is implemented.
 * Enable some game configs (speed, song offset)
 * Investigate how to fix global offset
 * Clear the messed up code (the dialog class, `enum class GradeMark`)
+* Create various gamesettings:
+  * InitialLeadIn
+  * PracticeRetryLeadIn
+  * Practice mode hold duration
+  * Practice mode settings (perhaps per song?)
