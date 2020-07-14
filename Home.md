@@ -34,5 +34,4 @@ Basic functionality is implemented.
 * Create various gamesettings:
   * InitialLeadIn
   * PracticeRetryLeadIn
-  * Practice mode hold duration
   * Practice mode settings (perhaps per song?)
