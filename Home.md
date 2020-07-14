@@ -27,14 +27,7 @@ The settings for the practice mode would be:
   * Miss+near count not more than __
 * Playback speed
 
-`Game` may be refactored into following hierarchical structure, although it may take too much work to actually do it:
-* `class BaseChartViewScene : public I...Tickable`: Contains logic for chart viewing.
-  * `class ChartViewScene : public BaseChartViewScene`: Contains logic for chart viewer mode.
-  * `class BaseGamePlayScene : public BaseChartViewScene`: The chart is being played real-time, and `gameplay.lua` is used for this scene.
-    * `class AutoPlayScene : public BaseGameScene`: The chart is not played by a player.
-    * `class GamePlayScene : public BaseGameScene`: The chart is played by a player.
-      * `class SPGameScene : public BaseGameScene`: For singleplay
-      * `class MPGameScene : public BaseGameScene`: For multiplay
-
-After examining `Game.cpp`, I decided that implementing this was feasible, but the B/C would be still too high.
-Let's just use existing `Game` class.
+Basic functionality is implemented.
+* Enable some game configs (speed, song offset)
+* Investigate how to fix global offset
+* Clear the messed up code (the dialog class, `enum class GradeMark`)
