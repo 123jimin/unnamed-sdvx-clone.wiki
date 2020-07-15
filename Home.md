@@ -20,7 +20,7 @@ The settings for the practice mode would be:
 * Playback speed
 
 Basic functionality is implemented.
-* Enable these configs
+* Make these configs adjustable on practice setup
     * Offset options
     * Speed options
     * Sud/Hid options
