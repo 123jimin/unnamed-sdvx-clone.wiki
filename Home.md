@@ -20,13 +20,18 @@ The settings for the practice mode would be:
 * Playback speed
 
 Basic functionality is implemented.
-* Enable some game configs (speed, song offset)
-* Investigate how to fix global offset
-* Clear the messed up code (the dialog class, `enum class GradeMark`)
-* Create various gamesettings:
-  * InitialLeadIn
-  * PracticeRetryLeadIn
+* Enable these configs
+    * Offset options
+    * Speed options
+    * Sud/Hid options
+* Create various game configs:
+  * Lead-in value for gameplay
+  * Lead-in value for practice
   * Practice mode settings (perhaps per song?)
+* Fix a problem where the game would softlock if the back key is disabled.
+* Various practice mode displays
+  * Current fail condition
+  * Detailed analysis on fail
 
 ## Improve rendering performance on CPU side
 Branch: `improve-render-cpu-perf`
