@@ -31,7 +31,7 @@ Basic functionality is implemented.
 * Fix a problem where the game would softlock if the back key is disabled.
 * Various practice mode displays
   * Current fail condition
-  * Detailed analysis on fail
+  * Report on fail (ex: __ note not pressed)
 
 ## Improve rendering performance on CPU side
 Branch: `improve-render-cpu-perf`
