@@ -20,6 +20,26 @@ The settings for the practice mode would be:
 * Playback speed
 
 Things to store on the DB:
+```sql
+CREATE TABLE PracticeSetups (
+  loop_success INTEGER,
+  loop_fail INTEGER,
+  range_begin INTEGER,
+  range_end INTEGER,
+  fail_cond_type INTEGER,
+  fail_cond_value INTEGER,
+  playback_speed_pct INTEGER,
+  inc_speed_on_success INTEGER,
+  inc_speed_pct INTEGER,
+  inc_streak INTEGER,
+  dec_speed_on_fail INTEGER,
+  dec_speed_pct INTEGER,
+  min_playback_speed_pct INTEGER,
+  max_rewind INTEGER,
+  max_rewind_measure INTEGER,
+  FOREIGN KEY(chart_id) REFERENCES Charts(rowid)
+)
+```
 
 ## Improve rendering performance on CPU side
 Branch: `improve-render-cpu-perf`
