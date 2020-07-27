@@ -23,6 +23,7 @@ Things to store on the DB:
 ```sql
 CREATE TABLE PracticeSetups (
   chart_id INTEGER,
+  setup_title TEXT,
   loop_success INTEGER,
   loop_fail INTEGER,
   range_begin INTEGER,
