@@ -22,6 +22,7 @@ The settings for the practice mode would be:
 Things to store on the DB:
 ```sql
 CREATE TABLE PracticeSetups (
+  chart_id INTEGER,
   loop_success INTEGER,
   loop_fail INTEGER,
   range_begin INTEGER,
