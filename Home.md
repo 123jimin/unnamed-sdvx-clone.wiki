@@ -19,19 +19,7 @@ The settings for the practice mode would be:
   * Miss+near count not more than __
 * Playback speed
 
-Basic functionality is implemented.
-* Make these configs adjustable on practice setup
-    * Offset options
-    * Speed options
-    * Sud/Hid options
-* Create various game configs:
-  * Lead-in value for gameplay
-  * Lead-in value for practice
-  * Practice mode settings (perhaps per song?)
-* Fix a problem where the game would softlock if the back key is disabled.
-* Various practice mode displays
-  * Current fail condition
-  * Report on fail (ex: __ note not pressed)
+Things to store on the DB:
 
 ## Improve rendering performance on CPU side
 Branch: `improve-render-cpu-perf`
