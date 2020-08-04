@@ -1,2 +1,96 @@
 ## What is practice mode?
+The **practice mode** is a mode where you can repeatedly play a part of a chart in USC.
+This mode is very useful for following situations:
+
+* You want to grind a chart until certain clear mark (Clear, UC, PUC) or grade (S, AAA+, AAA, ...) is achieved.
+* You want to repeatedly play a part of a chart.
+* You want to practice a part of a chart, in lower playback speed.
+
+### Before entering the practice mode
+![](https://i.imgur.com/dKpXdoK.png)
+* Set the key for the back button in the setting.
+* If you're using another skin, using the default skin's `scripts/gamesettingsdialog.lua` is highly recommended.
+
 ## How to enter practice mode?
+In the song selection scene, scroll to the chart you want to practice, then do one of the followings:
+
+**Method 1:**
+1. Press the grave(\`) key, which is usually located left to the number 1 key and just under the ESC key.
+
+**Method 2:**
+1. Press both FX buttons at the same time, which will open the gameplay settings dialog.
+2. Use the FX buttons to navigate to the "Game" tab.
+3. Use the left knob (or up/down arrow keys) to locate the cursor on the "Practice" button.
+    * Depending on skins, the buttons might be displayed as checkboxes or some other input controls.
+4. Press the START button.
+
+You'll enter the **practice setup** scene, where various options related to the practice mode can be adjusted.
+
+## Navigating the practice setup
+![](https://i.imgur.com/6Rkoqzk.png)
+
+For the practice setup dialog, the way of navigating is identical to that of gameplay settings dialog.
+* Press both FX buttons (or the Back button) to close/open the dialog.
+* Use the FX buttons to navigate between tabs.
+* Use the left knob (or up/down arrow keys) to navigate between various options.
+* Use the right knob (or left/right arrow keys) to adjust numeral options.
+* Use the START button to trigger buttons or check/uncheck checkboxes.
+
+When the dialog is closed, the chart will be autoplayed.
+* To pause, press one of the FX buttons.
+* To scroll the chart, use one of the knobs. (The right knob scrolls faster than the left knob.)
+
+## Basic options
+![](https://i.imgur.com/tTjODaV.png)
+
+* Set start point... to here
+    * The start point is where the chart will be started upon starting the practice.
+    * By triggering the button, the start point will be set to the moment which you're currently viewing.
+* Set end point... to here
+    * The end point is where the practice will be finished.
+    * Similarly for the start point, triggering this button will set the end point.
+    * If the end point is before the start point, the chart will be played until the end of the chart is reached.
+* Loop on success
+    * If this option is set, then upon reaching the end point, the chart will be restarted from the start point.
+* Loop on fail
+    * If this option is set, then upon failing, the chart will be restarted from the start point.
+* Enable navigation inputs for the setup
+    * If this option is _not_ set, then FX buttons and knobs will be disabled when the dialog is closed.
+    * This is useful for practicing while the chart is being autoplayed.
+    * Use the Back button to reopen the dialog.
+* Playback speed
+    * Adjust the playback speed of the song.
+    * There are several known bugs related to this setting.
+        * Some FX effects will be unaffected.
+        * For lower speeds the offset will be messed up.
+* Start practice
+    * Trigger this button to start the practice.
+* Exit
+    * Trigger this button to exit the practice mode.
+
+The score will be saved if the following conditions are met:
+* The playback speed is x1.0
+* The whole chart is being played
+    * The start point is 0
+    * The end point is located at or before the start point
+
+## Advanced practice mode options
+There are four tabs for advanced options.
+* **Looping**: for setting the start/end points
+* **LoopControl**: for controlling how the looping is done
+* **Mission**: for setting missions, where failing it will fail the practice
+* **Settings**: for setting other options related to gameplay
+### Looping
+![](https://i.imgur.com/ct2Lq6v.png)
+### LoopControl
+![](https://i.imgur.com/Gv1sib7.png)
+### Mission
+![](https://i.imgur.com/NkQgKfh.png)
+### Settings
+![](https://i.imgur.com/bxPN5XS.png)
+
+## Examples on setting the options
+* Grind a chart until PUC
+* Practice a part, starting from 50% playback speed and increasing it by 10%p upon UCing two times in a row
+
+## Skinning
