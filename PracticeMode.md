@@ -40,7 +40,7 @@ When the dialog is closed, the chart will be autoplayed.
 * To pause, press one of the FX buttons.
 * To scroll the chart, use one of the knobs. (The right knob scrolls faster than the left knob.)
 
-The basic method of setting up the practice mode is:
+The basic method of setting up for the practice is:
 1. Close the dialog.
 2. Scroll to the point where you want to start playing.
 3. Open the dialog and trigger the "Set start point... to here" button.
@@ -91,6 +91,14 @@ There are four tabs for advanced options.
 * **LoopControl**: for controlling how the looping is done
 * **Mission**: for setting missions, where failing it will fail the practice
 * **Settings**: for setting other options related to gameplay
+
+### Examples on using advanced options
+* Grind a chart until PUC
+    * Disable "loop on success" and enable "loop on fail".
+    * Clear both the "start point" and "end point".
+    * Set the mission to "Grade" and set the relevant value to "PUC".
+* Practice a part, starting from 50% playback speed and increasing it by 10%p upon UCing two times in a row
+
 ### Looping
 ![](https://i.imgur.com/ct2Lq6v.png)
 
@@ -141,9 +149,5 @@ Hence, the mission will be avoiding the fail condition.
     * You can specify the wait time until the chart appears.
 * Rever to the setup after the result is shown
     * Instead of going back to the song selection scene, revert to the practice setup again.
-
-## Examples on setting the options
-* Grind a chart until PUC
-* Practice a part, starting from 50% playback speed and increasing it by 10%p upon UCing two times in a row
 
 ## Skinning
