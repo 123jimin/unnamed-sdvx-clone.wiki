@@ -43,20 +43,20 @@ When the dialog is closed, the chart will be autoplayed.
 The basic method of setting up for the practice is:
 1. Close the dialog.
 2. Scroll to the point where you want to start playing.
-3. Open the dialog and trigger the "Set start point... to here" button.
+3. Open the dialog and trigger the "Set the start point ... to here" button.
 4. Close the dialog again.
 5. Scroll to the point where you want to end playing.
-6. Open the dialog and trigger the "Set end point... to here" button.
+6. Open the dialog and trigger the "Set the end point ... to here" button.
 7. Toggle the "Loop on success" checkbox.
 8. Trigger the "Start practice" button to start.
 
 ## Basic options
 ![](https://i.imgur.com/tTjODaV.png)
 
-* Set start point... to here
+* Set the start point ... to here
     * The start point is where the chart will be started upon starting the practice.
     * By triggering the button, the start point will be set to the moment which you're currently viewing.
-* Set end point... to here
+* Set the end point ... to here
     * The end point is where the practice will be finished.
     * Similarly for the start point, triggering this button will set the end point.
     * If the end point is before the start point, the chart will be played until the end of the chart is reached.
@@ -95,9 +95,14 @@ There are four tabs for advanced options.
 ### Examples on using advanced options
 * Grind a chart until PUC
     * Disable "loop on success" and enable "loop on fail".
-    * Clear both the "start point" and "end point".
+    * Clear both the start point and the end point".
     * Set the mission to "Grade" and set the relevant value to "PUC".
 * Practice a part, starting from 50% playback speed and increasing it by 10%p upon UCing two times in a row
+    * Enable both "loop on success" and "loop on fail".
+    * Set the playback speed to "50%".
+    * Set the start point and the end point the the position where you want them to be.
+    * Enable "Increase speed on success", set the increment to "10%p", and set the streak to "2".
+    * Set the mission to "Miss" and set the relevant value to "0".
 
 ### Looping
 ![](https://i.imgur.com/ct2Lq6v.png)
