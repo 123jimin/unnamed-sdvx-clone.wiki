@@ -152,7 +152,7 @@ Hence, the mission will be avoiding the fail condition.
     * This is intended as a workaround for the offset problem related to setting a low playback speed.
 * Lead-in time for practices
     * You can specify the wait time until the chart appears.
-* Rever to the setup after the result is shown
+* Revert to the setup after the result is shown
     * Instead of going back to the song selection scene, revert to the practice setup again.
 
 ## Skinning
