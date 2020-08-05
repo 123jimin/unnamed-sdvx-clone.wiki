@@ -156,3 +156,32 @@ Hence, the mission will be avoiding the fail condition.
     * Instead of going back to the song selection scene, revert to the practice setup again.
 
 ## Skinning
+Following scripts are changed.
+
+### gameplay.lua
+Not updating this file does not heavily affect the features of the practice mode.
+* `gameplay` table has additional field `practice_setup`.
+    * If this is `nil`, then the game is not in the practice mode.
+    * If this is `false`, then the game is in the practice mode, and the practice is being played right now.
+    * If this is `true`, then the game is in the practice setup. Note that if this is `true`, then `autoplay` is also `true`.
+* New function: `practice_start(mission_type, mission_threshold, mission_description)`
+    * This is called when the practice is being started.
+    * `mission_type`: current mission type (one of `None`, `Score`, `Grade`, `Miss`, `MissAndNear`, and `Gauge`)
+    * `mission_threshold`: the parameter value for the current mission
+    * `mission_description`: a textual description for the current mission, suitable for displaying
+* New function: `practice_end_run(playCount, successCount, isSuccessful, scoring)`
+    * This is called when a run ("one loop") is finished.
+    * `playCount`, `successCount`, `isSuccessful` are self-explationary.
+    * `scoring` is a table containing informations on the current run with the following fields.
+        * `score`, `perfects`, `goods`, `misses`, `medianHitDelta`, `meanHitDelta`, `medianHitDeltaAbs`, `meanHitDeltaAbs`
+        * `score` changes depending on current score display setting.
+* New function: `practice_end(playCount, successCount)`
+    * This is called when the practice setup is entered again after practicing.
+
+### gamesettingsdialog.lua
+There are several changes which may affect the practice mode.
+
+* `SettingsDiag` has additional fields `posX` and `posY`.
+    * `0.0`: the dialog should be located at the left or top
+    * `1.0`: the dialog should be located at the right or bottom
+* There is an additional type for `settings` called `"button"`.
