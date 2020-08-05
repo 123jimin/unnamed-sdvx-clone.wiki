@@ -40,6 +40,16 @@ When the dialog is closed, the chart will be autoplayed.
 * To pause, press one of the FX buttons.
 * To scroll the chart, use one of the knobs. (The right knob scrolls faster than the left knob.)
 
+The basic method of setting up the practice mode is:
+1. Close the dialog.
+2. Scroll to the point where you want to start playing.
+3. Open the dialog and trigger the "Set start point... to here" button.
+4. Close the dialog again.
+5. Scroll to the point where you want to end playing.
+6. Open the dialog and trigger the "Set end point... to here" button.
+7. Toggle the "Loop on success" checkbox.
+8. Trigger the "Start practice" button to start.
+
 ## Basic options
 ![](https://i.imgur.com/tTjODaV.png)
 
@@ -61,6 +71,7 @@ When the dialog is closed, the chart will be autoplayed.
 * Playback speed
     * Adjust the playback speed of the song.
     * There are several known bugs related to this setting.
+        * Higher than 100% is currently not supported due to a critical bug.
         * Some FX effects will be unaffected.
         * For lower speeds the offset will be messed up.
 * Start practice
@@ -82,12 +93,54 @@ There are four tabs for advanced options.
 * **Settings**: for setting other options related to gameplay
 ### Looping
 ![](https://i.imgur.com/ct2Lq6v.png)
+
+You can fine-control the loop points, by specifying the measure number or the timestamp in milliseconds.
+
 ### LoopControl
 ![](https://i.imgur.com/Gv1sib7.png)
+
+You can control what happens when a play is restarted due to looping.
+
+* Increase speed on success
+    * If the last play was not failed, increase the playback speed by given amount.
+    * You can specify the increment in %p, and the required amount of streaks.
+* Decrease speed on fail
+    * On fail, decrease the playback speed by given amount.
+    * You can also specify the minimum speed for this feature.
+* Set maximum amount of rewinding on fail
+    * On fail, instead of going back all the way to the start point, go back maximal amount of measures specified.
+
 ### Mission
 ![](https://i.imgur.com/NkQgKfh.png)
+
+You can specify a fail condition, where satisfying it will immediately result in a fail.
+
+Hence, the mission will be avoiding the fail condition.
+
+* None
+* Score (Score less than)
+    * If the max possible score is less than the specified value, then the play will fail.
+* Grade (Grade less taan)
+    * If the max possible grade is less than the specified value, then the play will fail.
+* Miss (Miss more than)
+    * If the # of misses is above the specified value, then the play will fail.
+* MissAndNear (Miss+Near more than)
+    * If the # of misses and nears is above the specified value, then the play will fail.
+* Gauge (Gauge less than)
+    * If the gauge is less than the specified value, then the play will fail.
+    * Note that this option is only useful when the hard gauge is being used.
+
 ### Settings
 ![](https://i.imgur.com/bxPN5XS.png)
+
+* Global offset, chart offset
+* Temporary offset
+    * You can specify additional offset, which will not be stored.
+    * This is intended as a workaround for the offset problem related to setting a low playback speed.
+* Lead-in time for practices
+    * You can specify the wait time until the chart appears.
+* Rever to the setup after the result is shown
+    * Instead of going back to the song selection scene, revert to the practice setup again.
 
 ## Examples on setting the options
 * Grind a chart until PUC
