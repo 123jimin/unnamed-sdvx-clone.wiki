@@ -1,54 +1,54 @@
 ## 연습모드란?
-The **practice mode** is a mode where you can repeatedly play a part of a chart in USC.
-This mode is very useful for following situations:
+연습모드는 USC에서 채보의 일부분을 반복해서 플레이 할 수 있게 해 주는 모드입니다.
+연습모드는 다음과 같은 상황에서 매우 유용합니다.
 
-* You want to grind a chart until certain clear mark (Clear, UC, PUC) or grade (S, AAA+, AAA, ...) is achieved.
-* You want to repeatedly play a part of a chart.
-* You want to practice a part of a chart, in lower playback speed.
+* 특정 클리어 마크 (클리어, 얼체, 퍼얼체)나 점수(S, AAA+, AAA, ...)를 얻을 때까지 박기
+* 채보의 일부분을 반복해서 연습하기
+* 채보의 일부분을 낮은 속도로 연습
 
 ### 연습모드에 들어가기 전에
 ![](https://i.imgur.com/dKpXdoK.png)
-* Set the key for the back button in the setting.
-* If you're using another skin, using the default skin's `scripts/gamesettingsdialog.lua` is highly recommended.
+* 설정화면에서 Back 버튼에 해당하는 키를 설정 해 주세요.
+* 기타 스킨을 사용하고 있다면, 기본 스킨의 `scripts/gamesettingsdialog.lua`를 사용할 것을 강력히 권장합니다.
 
 ## 연습모드로 들어가는 방법
-In the song selection scene, scroll to the chart you want to practice, then do one of the followings:
+곡 선택 화면에서, 연습하고 싶은 채보를 선택한 다음, 다음 두 가지 중 한 방법으로 들어갈 수 있습니다.
 
-**Method 1:**
-1. Press the grave(\`) key, which is usually located left to the number 1 key and just under the ESC key.
+**첫 번째 방법:**
+1. 물결키(\~)를 누릅니다. 이 키는 보통 숫자키 1의 왼쪽, ESC키의 아래쪽에 있습니다.
 
-**Method 2:**
-1. Press both FX buttons at the same time, which will open the gameplay settings dialog.
-2. Use the FX buttons to navigate to the "Game" tab.
-3. Use the left knob (or up/down arrow keys) to locate the cursor on the "Practice" button.
-    * Depending on skins, the buttons might be displayed as checkboxes or some other input controls.
-4. Press the START button.
+**두 번째 방법:**
+1. 두 FX 버튼을 동시에 눌러, 게임플레이 설정 창을 띄웁니다.
+2. FX 버튼을 이용해 "Game" 탭을 엽니다.
+3. 왼쪽 노브 (또는 위/아래 방향키)를 이용해 "Practice" 버튼으로 커서를 이동합니다.
+    * 스킨에 따라, 버튼 대신 체크박스 혹은 다른 입력 요소로 표시될 수 있습니다.
+4. START 버튼을 누릅니다.
 
-You'll enter the **practice setup** scene, where various options related to the practice mode can be adjusted.
+이렇게 하면, 연습모드와 관련된 각종 옵션을 설정할 수 있는 연습모드 설정 화면으로 이동하게 됩니다.
 
 ## 연습모드 설정 메뉴 조작법
 ![](https://i.imgur.com/6Rkoqzk.png)
 
-For the practice setup dialog, the way of navigating is identical to that of gameplay settings dialog.
-* Press both FX buttons (or the Back button) to close/open the dialog.
-* Use the FX buttons to navigate between tabs.
-* Use the left knob (or up/down arrow keys) to navigate between various options.
-* Use the right knob (or left/right arrow keys) to adjust numeral options.
-* Use the START button to trigger buttons or check/uncheck checkboxes.
+연습모드 설정 창을 조작하는 방법은 게임플레이 설정 창을 조작하는 방법과 동일합니다.
+* 두 FX 버튼을 동시에 누르거나, Back 버튼을 눌러 창을 열고 닫습니다.
+* FX 버튼을 이용해 여러 탭을 오고 갈 수 있습니다.
+* 왼쪽 노브 (또는 위/아래 방향키)를 이용해 각 옵션을 오갈 수 있습니다.
+* 오른쪽 노브 (또는 좌/우 방향키)를 이용해 숫자값 옵션을 조절할 수 있습니다.
+* START 버튼을 눌러 버튼이나 체크박스를 조작할 수 있습니다.
 
-When the dialog is closed, the chart will be autoplayed.
-* To pause, press one of the FX buttons.
-* To scroll the chart, use one of the knobs. (The right knob scrolls faster than the left knob.)
+설정 창이 닫혀 있을 때, 채보는 오토플레이 상태로 재생됩니다.
+* 일시정지하려면 FX 버튼 한 개를 누르면 됩니다.
+* 노브를 사용하여 채보를 스크롤할 수 있습니다. (오른쪽 노브를 사용하면 더 빠르게 스크롤 할 수 있습니다.)
 
-The basic method of setting up for the practice is:
-1. Close the dialog.
-2. Scroll to the point where you want to start playing.
-3. Open the dialog and trigger the "Set the start point ... to here" button.
-4. Close the dialog again.
-5. Scroll to the point where you want to end playing.
-6. Open the dialog and trigger the "Set the end point ... to here" button.
-7. Toggle the "Loop on success" checkbox.
-8. Trigger the "Start practice" button to start.
+간단하게 연습 모드를 설정하는 방법은 다음과 같습니다.
+1. 창을 닫습니다.
+2. 시작하고 싶은 지점으로 스크롤합니다.
+3. 창을 열고, "Set the start point ... to here" 버튼을 누릅니다.
+4. 창을 다시 닫습니다.
+5. 연습을 끝내고 싶은 지점으로 스크롤합니다.
+6. 창을 열고 "Set the end point ... to here" 버튼을 누릅니다.
+7. "Loop on success" 체크박스를 체크합니다.
+8. "Start practice" 버튼을 눌러 연습을 시작합니다.
 
 ## 기본 설정
 ![](https://i.imgur.com/tTjODaV.png)
