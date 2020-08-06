@@ -80,7 +80,7 @@ The basic method of setting up for the practice is:
     * Trigger this button to exit the practice mode.
 
 The score will be saved if the following conditions are met:
-* The playback speed is x1.0
+* The playback speed is x1.0 (100%)
 * The whole chart is being played
     * The start point is 0
     * The end point is located at or before the start point
