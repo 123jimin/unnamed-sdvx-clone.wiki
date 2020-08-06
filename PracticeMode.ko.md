@@ -54,36 +54,34 @@
 ![](https://i.imgur.com/tTjODaV.png)
 
 * Set the start point ... to here
-    * The start point is where the chart will be started upon starting the practice.
-    * By triggering the button, the start point will be set to the moment which you're currently viewing.
+    * 버튼을 누르면 현재 보고 있는 지점이 시작 지점으로 설정됩니다.
 * Set the end point ... to here
-    * The end point is where the practice will be finished.
-    * Similarly for the start point, triggering this button will set the end point.
-    * If the end point is before the start point, the chart will be played until the end of the chart is reached.
+    * 버튼을 누르면 현재 보고 있는 지점이 끝 지점으로 설정됩니다.
+    * 끝 지점이 시작 지점의 이전이라면, 채보가 끝날 때 까지 연습이 진행됩니다.
 * Loop on success
-    * If this option is set, then upon reaching the end point, the chart will be restarted from the start point.
+    * 이 옵션이 설정되어 있다면, 끝 지점에 도달했을 때 시작 지점부터 재시작합니다.
 * Loop on fail
-    * If this option is set, then upon failing, the chart will be restarted from the start point.
+    * 이 옵션이 설정되어 있다면, 폭사했을 때 시작 지점부터 재시작합니다.
 * Enable navigation inputs for the setup
-    * If this option is _not_ set, then FX buttons and knobs will be disabled when the dialog is closed.
-    * This is useful for practicing while the chart is being autoplayed.
-    * Use the Back button to reopen the dialog.
+    * 이 옵션이 설정되어 있지 _않다면_, 설정 화면에서 창이 닫혀 있을 때 FX키와 노브 등을 사용할 수 없게 됩니다.
+    * 채보가 오토플레이 상태로 재생중일 때 연습하고 싶다면 유용합니다.
+    * Back 버튼을 눌러 창을 다시 열 수 있습니다.
 * Playback speed
-    * Adjust the playback speed of the song.
-    * There are several known bugs related to this setting.
-        * Higher than 100% is currently not supported due to a critical bug.
-        * Some FX effects will be unaffected.
-        * For lower speeds the offset will be messed up.
+    * 곡의 재생 속도를 조절합니다.
+    * 이 옵션에는 알려진 버그가 좀 있습니다.
+        * 100%보다 빠른 속도는 버그 때문에 막아놓았습니다.
+        * 몇몇 FX 효과는 영향을 받지 않습니다.
+        * 낮은 속도로 설정하였을 때, 오프셋이 맞지 않는 버그가 있습니다.
 * Start practice
-    * Trigger this button to start the practice.
+    * 이 버튼을 눌러 연습을 시작할 수 있습니다.
 * Exit
-    * Trigger this button to exit the practice mode.
+    * 이 버튼을 눌러 연습 모드에서 나갈 수 있습니다.
 
-The score will be saved if the following conditions are met:
-* The playback speed is x1.0
-* The whole chart is being played
-    * The start point is 0
-    * The end point is located at or before the start point
+다음 조건이 모두 맞으면 연습 모드에서도 점수가 저장됩니다.
+* 재생 속도가 x1.0 (100%)로 설정되어 있음.
+* 채보 전체를 플레이함.
+    * 시작 지점이 0으로 설정되어 있음.
+    * 끝 지점은 시작 지점과 동일하거나 이전임.
 
 ## 고급 설정
 There are four tabs for advanced options.
