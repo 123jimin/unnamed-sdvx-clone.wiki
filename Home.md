@@ -15,6 +15,7 @@ Things to do (or maybe not)
     * Distribution graph (delta-frequency)
 * Hard mode display
 * Timing window display
+* Practice mode-related informations
 
 ### Hard mode
 * Custom window settings for perfects and nears
