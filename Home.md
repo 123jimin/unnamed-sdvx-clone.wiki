@@ -9,6 +9,12 @@ Things to do (or maybe not)
 * Delta bar during play (like Osu)
 * Hard mode display
 
+`button_hit(idx, rating, delta)` exists, but it's currently unused by the default skin.
+* Show the delta bar for overall judges (optional)
+    * Show recent deltas
+* Show the button overlay (optional)
+    * Color-code the deltas from 0 to near (customizable)
+
 ### `result` UI improvement
 * Graphs for deltas (like ITG)
     * Dot graph (time-delta)
