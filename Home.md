@@ -15,7 +15,7 @@ Things to do (or maybe not)
     - [X] Pass timing window-related information to `result`
     - [X] Display "Expand Judge" on `result`, when the timing window is too large.
     - [ ] ※ Display timing window-related information on `result`
-- [ ] Gameplay options
+- [X] Gameplay options
     - "Crit", "Near", "Hold", "Set to NORMAL", "Set to HARD"
     - Where to put these options?
         1. Put these in the 'Offsets' tab, and change the name of the tab into 'Timing'.
