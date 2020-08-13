@@ -10,10 +10,10 @@ Things to do (or maybe not)
     - [ ] Timing windows stored on replays
     - [ ] ※ Timing windows stored on the database
 - [ ] UI displays
-    - [ ] Pass timing window-related information to `gameplay`
-    - [ ] Display "Expand Judge" on `gameplay`, when the timing window is too large.
-    - [ ] Pass timing window-related information to `result`
-    - [ ] Display "Expand Judge" on `result`, when the timing window is too large.
+    - [X] Pass timing window-related information to `gameplay`
+    - [X] Display "Expand Judge" on `gameplay`, when the timing window is too large.
+    - [X] Pass timing window-related information to `result`
+    - [X] Display "Expand Judge" on `result`, when the timing window is too large.
     - [ ] ※ Display timing window-related information on `result`
 - [ ] Gameplay options
     - "Crit", "Near", "Hold", "Set to NORMAL", "Set to HARD"
