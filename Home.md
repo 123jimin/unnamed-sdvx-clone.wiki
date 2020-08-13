@@ -1,16 +1,17 @@
 Things to do (or maybe not)
 
 ## Improve game judgement-related features
+※: Implement it in a later phase.
 ### Customizable timing window
 - [X] Custom window settings for perfects, nears, and holds
     * Windows for error _can not_ be adjusted
 - [ ] There are two preset window values: "normal" and "hard"
     - [X] If any of the window is wider than "normal", then the score is not stored. (No cheating)
-    - [ ] Timing windows stored on the database and on the replays
+    - [ ] ※ Timing windows stored on the database and on the replays
 - [ ] UI displays
     - [X] Pass timing window-related information to `gameplay`
     - [ ] Pass timing window-related information to `result`
-    - [ ] Display timing window-related information on `result`
+    - [ ] ※ Display timing window-related information on `result`
 - [ ] Gameplay options
   
 ### Hard mode
