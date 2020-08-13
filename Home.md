@@ -7,7 +7,8 @@ Things to do (or maybe not)
     * Windows for error _can not_ be adjusted
 - [ ] There are two preset window values: "normal" and "hard"
     - [X] If any of the window is wider than "normal", then the score is not stored. (No cheating)
-    - [ ] ※ Timing windows stored on the database and on the replays
+    - [ ] Timing windows stored on replays
+    - [ ] ※ Timing windows stored on the database
 - [ ] UI displays
     - [X] Pass timing window-related information to `gameplay`
     - [ ] Pass timing window-related information to `result`
