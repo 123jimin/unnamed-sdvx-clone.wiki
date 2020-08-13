@@ -44,6 +44,38 @@ Things to do (or maybe not)
 - [ ] Display the dot graph (time-delta) on `result`
 - [ ] Display the distribution graph (delta-frequency) on `result`
 
+Informations to be displayed (***bold italic***: currently not available):
+* Chart title
+* Chart composer
+* ***Chart effector***
+* ***Jacket artist***
+* Chart difficulty
+* Chart level
+* Gauge Type
+* Gauge Graph
+* Score
+* ***Badge***
+* End Gauge
+* Crits
+* Nears
+    * Earlies
+    * Lates
+* Errors
+* Max Combo
+* Median Delta
+* Mean Delta
+* ***Max Delta***
+* ***Median Abs. Delta***
+* ***Mean Abs. Delta***
+* ***Delta Dot Graph***
+* ***Delta Distribution Graph***
+* Other Scores
+    * Rank
+    * Score
+    * Date
+    * ***Badge***
+    * ***End Gauge***
+
 ### Other
 - [ ] Display practice mode-related informations on `result`
     - [ ] Mission
