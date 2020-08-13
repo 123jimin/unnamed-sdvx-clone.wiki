@@ -7,7 +7,7 @@ Things to do (or maybe not)
     * Do not implement adjustements for error window.
 - [ ] There are two preset window values: "normal" (46/92/138 ms) and "hard" (23/46/138 ms)
     - [X] If any of the window is wider than "normal", then the score is not stored. (No cheating)
-    - [ ] Timing windows stored on replays
+    - [X] Timing windows stored on replays
     - [ ] ※ Timing windows stored on the database
 - [ ] UI displays
     - [X] Pass timing window-related information to `gameplay`
