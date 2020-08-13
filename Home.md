@@ -14,6 +14,10 @@ Things to do (or maybe not)
     - [ ] Pass timing window-related information to `result`
     - [ ] ※ Display timing window-related information on `result`
 - [ ] Gameplay options
+    - "Crit", "Near", "Hold", "Set to NORMAL", "Set to HARD"
+    - Where to put these options?
+        1. Put these in the 'Offsets' tab, and change the name of the tab into 'Timing'.
+        2. Create a new tab named 'HitWindow'.
   
 ### Hard mode
 - [ ] Score separation
