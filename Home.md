@@ -1,37 +1,46 @@
 Things to do (or maybe not)
 
-## Improve Nautica downloading 
 ## Improve game judgement-related features
-### Stat improvement
-* Calculate "max abs offset" stat
+### Customizable timing window
+- [X] Custom window settings for perfects, nears, and holds
+    * Windows for error _can not_ be adjusted
+- [ ] There are two preset window values: "normal" and "hard"
+    - [X] If any of the window is wider than "normal", then the score is not stored. (No cheating)
+    - [ ] Timing windows stored on the database and on the replays
+- [ ] UI displays
+    - [X] Pass timing window-related information to `gameplay`
+    - [ ] Pass timing window-related information to `result`
+    - [ ] Display timing window-related information on `result`
+- [ ] Gameplay options
+  
+### Hard mode
+- [ ] Score separation
+    - [ ] Store timing windows on game DB.
+    - [ ] Store timing windows on replays.
+    - [ ] Show hard-mode scores on suitable condition.
+        - Implicit: when the timing window satisfies the hard-mode condition.
+        - Explicit: when the user toggles between normal/hard mode.
+    - [ ] For hard modes, only the hard mode replays will be displayed.
+- [ ] UI displays
+    - [ ] Display whether the play is hard-mode on `gameplay`
+    - [ ] Display whether the play is hard-mode on `result`
 
-### `gameplay` UI improvement
-* Delta bar during play (like Osu)
-* Hard mode display
-
+### `gameplay` UI improvenet
 `button_hit(idx, rating, delta)` exists, but it's currently unused by the default skin.
-* Show the delta bar for overall judges (optional)
-    * Show recent deltas
-* Show the button overlay (optional)
-    * Color-code the deltas from 0 to near (customizable)
+
+- [ ] Delta bar during play
+- [ ] Show the optional button overlay
 
 ### `result` UI improvement
-* Graphs for deltas (like ITG)
-    * Dot graph (time-delta)
-    * Distribution graph (delta-frequency)
-* Hard mode display
-* Timing window display
-* Practice mode-related informations
+- [ ] Calculate and display "max abs offset" stat on `result`
+- [ ] Display the dot graph (time-delta) on `result`
+- [ ] Display the distribution graph (delta-frequency) on `result`
 
-### Hard mode
-* Custom window settings for perfects and nears
-    * Windows for hold notes also adjusted accordingly
-    * Windows for error is _not_ adjusted
-    * How about lasers? (Current thought: laser-related timings are not modified.)
-    * There are two preset window values: "normal" and "hard"
-        * If both windows are narrower than "hard", then the score's thought to be played on "the hard mode".
-        * If any of the window is wider than "normal", then the score is not stored. (No cheating)
-    * Timing windows stored on the database and on the replays
+### Other
+- [ ] Display practice mode-related informations on `result`
+    - [ ] Mission
+    - [ ] Retry count
 
+## Improve Nautica downloading
 ## Improve how input commands work
 * A command should be tied to a combination of buttons (controller or keyboard)
