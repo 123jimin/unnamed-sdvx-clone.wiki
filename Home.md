@@ -4,14 +4,16 @@ Things to do (or maybe not)
 ※: Implement it in a later phase.
 ### Customizable timing window
 - [X] Custom window settings for perfects, nears, and holds
-    * Windows for error _can not_ be adjusted
-- [ ] There are two preset window values: "normal" and "hard"
+    * Do not implement adjustements for error window.
+- [ ] There are two preset window values: "normal" (46/92/138 ms) and "hard" (23/46/138 ms)
     - [X] If any of the window is wider than "normal", then the score is not stored. (No cheating)
     - [ ] Timing windows stored on replays
     - [ ] ※ Timing windows stored on the database
 - [ ] UI displays
-    - [X] Pass timing window-related information to `gameplay`
+    - [ ] Pass timing window-related information to `gameplay`
+    - [ ] Display "Expand Judge" on `gameplay`, when the timing window is too large.
     - [ ] Pass timing window-related information to `result`
+    - [ ] Display "Expand Judge" on `result`, when the timing window is too large.
     - [ ] ※ Display timing window-related information on `result`
 - [ ] Gameplay options
     - "Crit", "Near", "Hold", "Set to NORMAL", "Set to HARD"
