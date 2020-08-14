@@ -21,8 +21,6 @@ Things to do (or maybe not)
   
 ### Hard mode
 - [ ] Score separation
-    - [ ] Store timing windows on game DB.
-    - [ ] Store timing windows on replays.
     - [ ] Show hard-mode scores on suitable condition.
         - Implicit: when the timing window satisfies the hard-mode condition.
         - Explicit: when the user toggles between normal/hard mode.
