@@ -67,6 +67,7 @@ Informations to be displayed (***bold italic***: currently not available):
 * ***Delta Distribution Graph***
 * ***Practice Mission***
 * ***Practice Retry Count***
+* ***Playback Speed***
 * Other Scores
     * Rank
     * Score
