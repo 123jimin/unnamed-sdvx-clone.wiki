@@ -65,6 +65,8 @@ Informations to be displayed (***bold italic***: currently not available):
 * ***Mean Abs. Delta***
 * ***Delta Dot Graph***
 * ***Delta Distribution Graph***
+* ***Practice Mission***
+* ***Practice Retry Count***
 * Other Scores
     * Rank
     * Score
