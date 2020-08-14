@@ -80,6 +80,7 @@ Informations to be displayed (***bold italic***: currently not available):
 ## Improve Nautica downloading
 ## Automatic song offset detection
 - [ ] Create an option "automatically adjust song offset before first play".
+
 This would be a nice exercise of dealing audio data in USC.
 ## Improve how input commands work
 * A command should be tied to a combination of buttons (controller or keyboard)
