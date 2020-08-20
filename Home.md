@@ -26,6 +26,7 @@ Informations to be displayed (***bold italic***: currently not available):
 * Chart title
 * Chart composer
 * ***Chart effector***
+* Jacket
 * ***Jacket artist***
 * Chart difficulty
 * Chart level
