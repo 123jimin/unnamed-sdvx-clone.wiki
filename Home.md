@@ -28,7 +28,7 @@ Check whether there's an inconsistency between timestamp from SDL and timestamp 
 ## Automatic song offset detection
 This would be a nice exercise of dealing audio data in USC.
 - [X] Implement automatic song offset detection.
-- [X] Add a button under 'song offset'
+- [ ] Add a button under 'song offset'
 
 ## Improve Nautica downloading
 
