@@ -17,56 +17,20 @@ Things to do (or maybe not)
 - [ ] Delta bar during play
 - [ ] Show the optional button overlay
 
-### `result` UI improvement
-- [ ] Calculate and display "max abs offset" stat on `result`
-- [ ] Display the dot graph (time-delta) on `result`
-- [ ] Display the distribution graph (delta-frequency) on `result`
-
-Informations to be displayed (***bold italic***: currently not available):
-* Chart title
-* Chart composer
-* ***Chart effector***
-* Jacket
-* ***Jacket artist***
-* Chart difficulty
-* Chart level
-* Gauge Type
-* Gauge Graph
-* Score
-* ***Badge***
-* End Gauge
-* Crits
-* Nears
-    * Earlies
-    * Lates
-* Errors
-* Max Combo
-* Median Delta
-* Mean Delta
-* ***Max Delta***
-* ***Median Abs. Delta***
-* ***Mean Abs. Delta***
-* ***Delta Dot Graph***
-* ***Delta Distribution Graph***
-* ***Practice Mission***
-* ***Practice Retry Count***
-* ***Playback Speed***
-* Other Scores
-    * Rank
-    * Score
-    * Date
-    * ***Badge***
-    * ***End Gauge***
+### Improve in-game timekeeping
+Check whether there's an inconsistency between timestamp from SDL and timestamp from AudioPlayback.
 
 ### Other
 - [ ] Display practice mode-related informations on `result`
     - [ ] Mission
     - [ ] Retry count
 
-## Improve Nautica downloading
 ## Automatic song offset detection
-- [ ] Create an option "automatically adjust song offset before first play".
-
 This would be a nice exercise of dealing audio data in USC.
+- [X] Implement automatic song offset detection.
+- [X] Add a button under 'song offset'
+
+## Improve Nautica downloading
+
 ## Improve how input commands work
 * A command should be tied to a combination of buttons (controller or keyboard)
