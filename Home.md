@@ -1,5 +1,18 @@
 Things to do (or maybe not)
 
+## Short list
+* Additional support for hard-mode
+    * Option for filtering highscores during gameplay / result
+        * Display all
+        * At least as strict as current window
+    * Explicit hard-mode
+        * Display whether the play is "hard-mode" on gameplay / result w/ an icon
+* gameplay UI improvement
+    * Currently there's no promising design...
+    * Delta bar overlay
+    * Delta per button overlay
+
+
 ## Improve game judgement-related features
 ### Hard mode
 - [ ] Score separation
