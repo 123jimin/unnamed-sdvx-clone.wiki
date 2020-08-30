@@ -1,6 +1,6 @@
 Things to do (or maybe not)
 
-## Short list
+## TODO list
 * Investigate occasional crashes
     * Crash related to stop SFX
     * Cleanup-related issues
