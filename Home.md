@@ -1,17 +1,22 @@
 Things to do (or maybe not)
 
 ## Short list
-* Additional support for hard-mode
-    * Option for filtering highscores during gameplay / result
-        * Display all
-        * At least as strict as current window
-    * Explicit hard-mode
-        * Display whether the play is "hard-mode" on gameplay / result w/ an icon
+* Investigate occasional crashes
+    * Crash related to stop sfx
+    * Cleanup-related issues
+* Option for filtering highscores during gameplay / result
+    * Display all
+    * At least as strict as current timing window
+* Automatic song offset computation
+* Explicit hard-mode
+    * Display whether the play is "hard-mode" on gameplay / result w/ an icon
 * gameplay UI improvement
     * Currently there's no promising design...
     * Delta bar overlay
     * Delta per button overlay
-
+* Nautica downloading improvement
+* Cleaning up default skin code
+* Improve how input commands work
 
 ## Improve game judgement-related features
 ### Hard mode
