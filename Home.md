@@ -2,21 +2,29 @@ Things to do (or maybe not)
 
 ## Short list
 * Investigate occasional crashes
-    * Crash related to stop sfx
+    * Crash related to stop SFX
     * Cleanup-related issues
 * Option for filtering highscores during gameplay / result
     * Display all
     * At least as strict as current timing window
+* Audio playback speed improvement
+    * Enable supporting >1.0 speed
+    * Fix offset problem on low speed
+    * Make SFXs respect playback speed
+    * Maintain constant pitch for different speed
 * Automatic song offset computation
-* Explicit hard-mode
-    * Display whether the play is "hard-mode" on gameplay / result w/ an icon
 * gameplay UI improvement
     * Currently there's no promising design...
     * Delta bar overlay
     * Delta per button overlay
 * Nautica downloading improvement
 * Cleaning up default skin code
+
+### Low-priority
 * Improve how input commands work
+* Explicit hard-mode
+    * Display whether the play is "hard-mode" on gameplay / result w/ an icon
+* Implement dual-mice on Linux
 
 ## Improve game judgement-related features
 ### Hard mode
