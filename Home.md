@@ -11,7 +11,7 @@ Things to do (or maybe not)
     - [ ] Display whether the play is hard-mode on `gameplay`
     - [ ] Display whether the play is hard-mode on `result`
 
-### `gameplay` UI improvenet
+### `gameplay` UI improvement
 `button_hit(idx, rating, delta)` exists, but it's currently unused by the default skin.
 
 - [ ] Delta bar during play
