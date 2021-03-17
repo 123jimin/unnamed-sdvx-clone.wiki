@@ -37,13 +37,12 @@ Things to do (or maybe not)
 ### Improve in-game timekeeping
 Check whether there's an inconsistency between timestamp from SDL and timestamp from AudioPlayback.
 
-### Improve how input commands work
-* A command should be tied to a combination of buttons (controller or keyboard)
-
 ### Improve Nautica downloading
+* Implement search functionality
+* Handle interrupted downloads
+* Implement 'download all in this page' (if puddi doesn't hate it)
 
 ### Low-priority
 * Improve how input commands work
-* Explicit hard-mode
-    * Display whether the play is "hard-mode" on gameplay / result w/ an icon
+    * A command should be tied to a combination of buttons (controller or keyboard)
 * Implement dual-mice on Linux
