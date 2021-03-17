@@ -17,7 +17,7 @@ Things to do (or maybe not)
 * Nautica downloading improvement
 * Cleaning up default skin code
 
-### General UI improvement
+### UI improvement
 * Refactor default skin's Lua codes
     * Extract common functions to another lua file (using `dofile` or something similar)
 * Better UI navigation
@@ -37,10 +37,10 @@ Things to do (or maybe not)
 ### Improve in-game timekeeping
 Check whether there's an inconsistency between timestamp from SDL and timestamp from AudioPlayback.
 
-### Improve Nautica downloading
-
 ### Improve how input commands work
 * A command should be tied to a combination of buttons (controller or keyboard)
+
+### Improve Nautica downloading
 
 ### Low-priority
 * Improve how input commands work
