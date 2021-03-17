@@ -37,8 +37,10 @@ Things to do (or maybe not)
 ### General UI improvement
 * Refactor Lua codes (extract common functions to another lua file)
 * Better UI navigation
+    * Do something with "hidden" keys (F12 for opening the folder of a chart, tilde for practice mode, ...)
     * Enable using mouse to navigate
 * Better manual chart offset adjustment
+    * Enable for skins to set chart offset in the result page (create a Lua API)
 
 ### `gameplay` UI improvement
 `button_hit(idx, rating, delta)` exists, but it's currently unused by the default skin.
