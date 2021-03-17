@@ -35,7 +35,8 @@ Things to do (or maybe not)
     - [ ] Display whether the play is hard-mode on `result`
 
 ### General UI improvement
-* Refactor Lua codes (extract common functions to another lua file)
+* Refactor default skin's Lua codes
+    * Extract common functions to another lua file (using `dofile` or something similar)
 * Better UI navigation
     * Do something with "hidden" keys (F12 for opening the folder of a chart, tilde for practice mode, ...)
     * Enable using mouse to navigate
