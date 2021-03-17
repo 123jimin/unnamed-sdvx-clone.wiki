@@ -39,8 +39,10 @@ Things to do (or maybe not)
 * Better UI navigation
     * Do something with "hidden" keys (F12 for opening the folder of a chart, tilde for practice mode, ...)
     * Enable using mouse to navigate
+    * Do something with currently-awkward practice mode setup
 * Better manual chart offset adjustment
-    * Enable for skins to set chart offset in the result page (create a Lua API)
+    * Enable for skins to set chart offsets in the result page (create a Lua API)
+    * Devise a way for users to set chart offsets in the result page (implement it in the default skin using above API)
 
 ### `gameplay` UI improvement
 `button_hit(idx, rating, delta)` exists, but it's currently unused by the default skin.
