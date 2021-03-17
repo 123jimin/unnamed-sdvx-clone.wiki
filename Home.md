@@ -1,9 +1,6 @@
 Things to do (or maybe not)
 
 ## TODO list
-* Investigate occasional crashes
-    * Crash related to stop SFX
-    * Cleanup-related issues
 * Option for filtering highscores during gameplay / result
     * Display all
     * At least as strict as current timing window
@@ -37,6 +34,12 @@ Things to do (or maybe not)
     - [ ] Display whether the play is hard-mode on `gameplay`
     - [ ] Display whether the play is hard-mode on `result`
 
+### General UI improvement
+* Refactor Lua codes (extract common functions to another lua file)
+* Better UI navigation
+    * Enable using mouse to navigate
+* Better manual chart offset adjustment
+
 ### `gameplay` UI improvement
 `button_hit(idx, rating, delta)` exists, but it's currently unused by the default skin.
 
@@ -45,16 +48,6 @@ Things to do (or maybe not)
 
 ### Improve in-game timekeeping
 Check whether there's an inconsistency between timestamp from SDL and timestamp from AudioPlayback.
-
-### Other
-- [ ] Display practice mode-related informations on `result`
-    - [ ] Mission
-    - [ ] Retry count
-
-## Automatic song offset detection
-This would be a nice exercise of dealing audio data in USC.
-- [X] Implement automatic song offset detection.
-- [ ] Add a button under 'song offset'
 
 ## Improve Nautica downloading
 
