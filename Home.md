@@ -21,6 +21,8 @@ Things to do (or maybe not)
 * Refactor default skin's Lua codes
     * Extract common functions to another lua file (using `dofile` or something similar)
 * Better UI navigation
+    * Title: Navigation using arrow key
+    * Setting: Go back using ESC
     * Do something with "hidden" keys (F12 for opening the folder of a chart, tilde for practice mode, ...)
     * Enable using mouse to navigate
     * Do something with currently-awkward practice mode setup
