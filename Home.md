@@ -22,7 +22,7 @@ Things to do (or maybe not)
 * Laser setting: switch x/y axes for mouse
 * Use multiple columns and add spacers, if doing so improves readability
 * Rename 'Online' to 'Multiplayer'
-* Add 'Key Bindings' above 'Input'
+* Separate 'Input' into 'Key Binding' and 'Input'
 
 ### UI improvement
 * Refactor default skin's Lua codes
