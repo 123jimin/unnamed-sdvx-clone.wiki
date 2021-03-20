@@ -18,8 +18,10 @@ Things to do (or maybe not)
 * Cleaning up default skin code
 
 ### Settings improvement
+* New Settings:
+    * Switch x/y axes for mouse
+    * Auto-adjust map offset on first-time play
 * Go back using ESC
-* Laser setting: switch x/y axes for mouse
 * Use multiple columns and add spacers, if doing so improves readability
 * Rename 'Online' to 'Multiplayer'
 * Separate 'Input' into 'Key Binding' and 'Input'
