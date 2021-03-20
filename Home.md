@@ -17,12 +17,18 @@ Things to do (or maybe not)
 * Nautica downloading improvement
 * Cleaning up default skin code
 
+### Settings screen improvement
+* Go back using ESC
+* Laser setting: switch x/y axes for mouse
+* Use multiple columns and add spacers, if doing so improves readability
+* Rename 'Online' to 'Multiplayer'
+* Add 'Key Bindings' above 'Input'
+
 ### UI improvement
 * Refactor default skin's Lua codes
     * Extract common functions to another lua file (using `dofile` or something similar)
 * Better UI navigation
     * Title: Navigation using arrow key
-    * Setting: Go back using ESC
     * Do something with "hidden" keys (F12 for opening the folder of a chart, tilde for practice mode, ...)
     * Enable using mouse to navigate
     * Do something with currently-awkward practice mode setup
