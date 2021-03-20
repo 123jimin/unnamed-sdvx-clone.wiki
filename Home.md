@@ -17,7 +17,7 @@ Things to do (or maybe not)
 * Nautica downloading improvement
 * Cleaning up default skin code
 
-### Settings screen improvement
+### Settings improvement
 * Go back using ESC
 * Laser setting: switch x/y axes for mouse
 * Use multiple columns and add spacers, if doing so improves readability
