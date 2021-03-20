@@ -23,7 +23,7 @@ Things to do (or maybe not)
     * Auto-adjust map offset on first-time play
 * Go back using ESC
 * Use multiple columns and add spacers, if doing so improves readability
-* Rename 'Online' to 'Multiplayer'
+* ~~Rename 'Online' to 'Multiplayer'~~ keep the name
 * Separate 'Input' into 'Key Binding' and 'Input'
 
 ### UI improvement
