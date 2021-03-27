@@ -17,15 +17,6 @@ Things to do (or maybe not)
 * Nautica downloading improvement
 * Cleaning up default skin code
 
-### Settings improvement
-* New Settings:
-    * Switch x/y axes for mouse
-    * Auto-adjust map offset on first-time play
-* Go back using ESC
-* Use multiple columns and add spacers, if doing so improves readability
-* ~~Rename 'Online' to 'Multiplayer'~~ keep the name
-* Separate 'Input' into 'Key Binding' and 'Input'
-
 ### UI improvement
 * Refactor default skin's Lua codes
     * Extract common functions to another lua file (using `dofile` or something similar)
