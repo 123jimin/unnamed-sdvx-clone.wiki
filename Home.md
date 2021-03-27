@@ -9,7 +9,6 @@ Things to do (or maybe not)
     * Fix offset problem on low speed
     * Make SFXs respect playback speed
     * Maintain constant pitch for different speed
-* Automatic song offset computation
 * gameplay UI improvement
     * Currently there's no promising design...
     * Delta bar overlay
