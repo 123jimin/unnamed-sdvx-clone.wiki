@@ -28,6 +28,15 @@ Things to do (or maybe not)
     * Enable for skins to set chart offsets in the result page (create a Lua API)
     * Devise a way for users to set chart offsets in the result page (implement it in the default skin using above API)
 
+### Bugfixes
+A collection of small bugfixes for the next PR
+- [X] Crash on offset computation: commit be7f070
+- [ ] Fix wrong window positions on application boot (monitor does not exist, window position out of visible range, etc...)
+    - [ ] Add "fix window positions on startup" which is enabled by default
+- [ ] Fix setting can't be done after unplugging a controller (issue #439)
+    - Storing device by its id would be done in another PR
+- [ ] Fix wrong unzipping for certain Nautica downloads (issue #444) 
+
 ### `gameplay` UI improvement
 `button_hit(idx, rating, delta)` exists, but it's currently unused by the default skin.
 
@@ -41,6 +50,7 @@ Check whether there's an inconsistency between timestamp from SDL and timestamp 
 * Implement search functionality
 * Handle interrupted downloads
 * Implement 'download all in this page' (if puddi doesn't hate it)
+* ESC closes level selection / etc overlay instead of exiting the download page
 
 ### Low-priority
 * Improve how input commands work
