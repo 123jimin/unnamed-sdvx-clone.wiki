@@ -21,6 +21,9 @@ A collection of small bugfixes for the next PR
 - [X] Crash on offset computation: commit be7f070
 - [ ] Fix wrong window positions on application boot (monitor does not exist, window position out of visible range, etc...)
     - [ ] Add "fix window positions on startup" which is enabled by default
+- [ ] Several small improvements for practice mode
+    - [ ] Change the default setting of 'loop on success' to on 
+    - [ ] Add an option to increase scroll speed for lower playback speed (issue #440)
 - [ ] Fix setting can't be done after unplugging a controller (issue #439)
     - Storing device by its id would be done in another PR
 - [X] Fix wrong unzipping for certain Nautica downloads (issue #444)
