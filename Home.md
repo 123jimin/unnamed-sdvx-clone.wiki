@@ -16,6 +16,41 @@ Things to do (or maybe not)
 * Nautica downloading improvement
 * Cleaning up default skin code
 
+### Bugfixes
+A collection of small bugfixes for the next PR
+- [X] Crash on offset computation: commit be7f070
+- [ ] Fix wrong window positions on application boot (monitor does not exist, window position out of visible range, etc...)
+    - [ ] Add "fix window positions on startup" which is enabled by default
+- [ ] Fix setting can't be done after unplugging a controller (issue #439)
+    - Storing device by its id would be done in another PR
+- [ ] Fix wrong unzipping for certain Nautica downloads (issue #444)
+
+### Scroll speed support
+- Improve performance by caching visual offsets on `Beatmap` or `BeatmapPlayback`
+- Compute and store "earliest appearance time", and use it to return re-appearing objects in `GetObjectsInViewRange` and `GetBarPositionsInViewRange`
+- Test long notes / lasers involving negative scroll speeds
+- Tie bg with scroll speedc
+- Do performance analysis on low speed / many notes / many scroll speed changes
+- Test cmod
+- Confirm the naming `scroll_speed` and its usage
+
+### "NotUSC"
+- Add clipping support
+    - Confirm the naming `clip_near` and `clip_far`
+    - Either by # of ticks or % between the judge line and the default track end
+    - Always by track pos (not note time), handled by renderer
+- Support multiple effect timelines
+    - Most effects: additive
+    - Scroll speed: multiplicative
+    - Clipping: prefer aux
+
+
+### Settings improvement
+- Store controller device ID (`SDL_JoystickGetDeviceGUID`) instead of index
+    - Note: "gamepad" is a specific kind of "joystick" in SDL
+- Profile creation / rename / reset / deletion on profiles tab
+- Input preset for keyboard / controller
+
 ### UI improvement
 * Refactor default skin's Lua codes
     * Extract common functions to another lua file (using `dofile` or something similar)
@@ -27,15 +62,6 @@ Things to do (or maybe not)
 * Better manual chart offset adjustment
     * Enable for skins to set chart offsets in the result page (create a Lua API)
     * Devise a way for users to set chart offsets in the result page (implement it in the default skin using above API)
-
-### Bugfixes
-A collection of small bugfixes for the next PR
-- [X] Crash on offset computation: commit be7f070
-- [ ] Fix wrong window positions on application boot (monitor does not exist, window position out of visible range, etc...)
-    - [ ] Add "fix window positions on startup" which is enabled by default
-- [ ] Fix setting can't be done after unplugging a controller (issue #439)
-    - Storing device by its id would be done in another PR
-- [ ] Fix wrong unzipping for certain Nautica downloads (issue #444) 
 
 ### `gameplay` UI improvement
 `button_hit(idx, rating, delta)` exists, but it's currently unused by the default skin.
