@@ -24,8 +24,9 @@ Things can be merged to `master`:
 - [X] Fix wrong unzipping for certain Nautica downloads (issue #444)
 
 Things can be merged to `develop`:
-- [ ] Fix wrong window positions on application boot (monitor does not exist, window position out of visible range, etc...)
-    - [ ] Add "fix window positions on startup" which is enabled by default
+- [X] Fix wrong window positions on application boot (monitor does not exist, window position out of visible range, etc...)
+    - [X] Add "fix window positions on startup" which is enabled by default
+- [X] Add fullscreen toggle to settings
 - [ ] Fix setting can't be done after unplugging a controller (issue #439)
     - Storing device by its id would be done in another PR
 - [X] Increase the bottom margin
