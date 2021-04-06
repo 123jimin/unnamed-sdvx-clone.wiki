@@ -28,7 +28,7 @@ Things can be merged to `develop`:
     - [ ] Add "fix window positions on startup" which is enabled by default
 - [ ] Fix setting can't be done after unplugging a controller (issue #439)
     - Storing device by its id would be done in another PR
-- [ ] Increase the bottom margin
+- [X] Increase the bottom margin
 
 
 Several small improvements for practice mode (to `develop`):
