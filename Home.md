@@ -19,19 +19,6 @@ Things to do (or maybe not)
 ### Bugfixes
 A collection of small bugfixes for the next PR
 
-Things can be merged to `master`:
-- [X] Crash on offset computation: commit be7f070
-- [X] Fix wrong unzipping for certain Nautica downloads (issue #444)
-
-Things can be merged to `develop`:
-- [X] Fix wrong window positions on application boot (monitor does not exist, window position out of visible range, etc...)
-    - [X] Add "fix window positions on startup" which is enabled by default
-- [X] Add fullscreen toggle to settings
-- [ ] Fix setting can't be done after unplugging a controller (issue #439)
-    - Storing device by its id would be done in another PR
-- [X] Increase the bottom margin
-
-
 Several small improvements for practice mode (to `develop`):
 - [ ] Change the default setting of 'loop on success' to on 
 - [ ] Add an option to increase scroll speed for lower playback speed (issue #440)
