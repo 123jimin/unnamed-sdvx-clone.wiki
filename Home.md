@@ -42,6 +42,9 @@ For `background` / `foreground` lua scripts:
     * Better calibration music
     * Implement calibration using microphone (experimental)
 
+### I18N support
+See PR #455
+
 ### Nautica integration improvement
 * Implement search functionality
 * Handle interrupted downloads
