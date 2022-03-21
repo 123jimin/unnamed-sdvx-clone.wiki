@@ -9,8 +9,8 @@ Things to do (or maybe not), generally ordered by priority
 ### Improve KSH support
 * Fix zoom values working differently from k-shoot mania
 
-Following is a list of suggestions _for the KSH spec_.
-* Add `scroll_speed` and `center_split` to KSH
+Following is a list of suggestions _for the KSH spec_, and not for either USC, KSH, or the KSH editor.
+* Add `scroll_speed` and `center_split` to the spec
 * Add bezier curve defs for lasers and zoom variables (something like `bezier-a_laser-l=0.5`)
 
 ### Playback speed improvement
