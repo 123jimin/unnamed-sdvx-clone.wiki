@@ -38,6 +38,7 @@ Basically, rebrand it as a 'chart viewer' which can be used in conjunction with 
 * Profile management (create/rename/reset/delete profiles)
 
 ### UI improvement
+* Create functions for better pop-up display
 * Better UI navigation
     * Title: Navigation using arrow key
     * Enable using mouse to navigate
@@ -51,16 +52,21 @@ Basically, rebrand it as a 'chart viewer' which can be used in conjunction with 
     * Enable for skins to set chart offsets in the result page (create a Lua API)
     * Devise a way for users to set chart offsets in the result page (implement it in the default skin using above API)
 
+### Lua improvement
+* Make `print` do something (to aid in development of skins / NotUSC)
+* Better Lua error display
+    * Show Lua error messages as pop-ups (can be hidden)
+    * SHow better stacktraces
+
 ### "NotUSC" support
 For `background` / `foreground` lua scripts:
+* Make current scoring info (combos, # of crits/nears/errors, ...) available
+* Add `LoadSample` function to load chart-specific sound samples
 * Add a version of `gfx.ImageRect` which can draw partial image
     * Reference: `CanvasRenderingContext2D.drawImage` on HTML5
     * Using `gfx.IntersectScissor` is super annoying.
-* Make current scoring info (combos, # of crits/nears/errors, ...) available 
-* Add `LoadSample` function to load chart-specific sound samples
 * Make chart data / RANMIR info (which lane goes to which button) available
 * Enable toggling score/gauge/... displays
-* Add support for rendering GIFs / drawing individual frame
 * Add support for rendering videos
     * Which format to use? - by Drewol
     * How to make an API that's easy to use and performant?
