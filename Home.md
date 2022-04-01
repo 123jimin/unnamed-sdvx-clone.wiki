@@ -72,6 +72,7 @@ For `background` / `foreground` lua scripts:
     * How to make an API that's easy to use and performant?
 
 ### Nautica integration improvement
+* Fix a problem where archives with nested folders are not extracted correctly.
 * Implement search functionality
 * Handle interrupted downloads
 * Implement 'download all in this page' (if puddi doesn't hate it)
