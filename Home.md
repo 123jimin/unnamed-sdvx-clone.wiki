@@ -3,6 +3,7 @@ Things to do (or maybe not), generally ordered by priority
 
 * Investigate annoying OpenGL error log
     * It does not happen often...
+    * Exact line: `OpenGL Error: 0000000000000502`
 
 ### Improve KSH support
 * Fix zoom values working differently from k-shoot mania
