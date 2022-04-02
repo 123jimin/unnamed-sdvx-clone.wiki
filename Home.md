@@ -2,9 +2,16 @@
 Things to do (or maybe not), generally ordered by priority
 
 * Investigate annoying OpenGL error log
+    * It does not happen often...
 
 ### Improve KSH support
 * Fix zoom values working differently from k-shoot mania
+    * Initially thought that it's just a ksh version issue, but turned out that
+    * Note: Camera logic for [USC](https://github.com/Drewol/unnamed-sdvx-clone/blob/6836097ba4d0e0f7908c70de15135628d787c5a6/Main/src/Camera.cpp#L236) vs. [KSM](https://github.com/m4saka/kshootmania-v1/blob/b56f50c7d22de2ccf80c960472b4c5f61cb840c0/src/scene/play/play_draw_frame.hsp#L682)
+
+![image](https://user-images.githubusercontent.com/835369/161380900-89931321-76ba-454b-8db3-f099903dc6d5.png)
+
+`zoom_bottom=300 zoom_top=0`
 
 Following is a list of suggestions _for the KSH spec_, and not for either USC, KSH, or the KSH editor.
 * Add `scroll_speed` and `center_split` to the spec
