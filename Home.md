@@ -19,11 +19,6 @@ Following is a list of suggestions _for the KSH spec_, and not for either USC, K
 * Add `scroll_speed` and `center_split` to the spec
 * Add bezier curve defs for lasers and zoom variables (something like `bezier-a_laser-l=0.5`)
 
-### Playback speed improvement
-* Add an option to adjust scroll speed for different playback speeds (issue #440)
-* Enable >1.0 speed
-* Make SFXs respect playback speed
-
 ### Practice setup improvement
 Basically, rebrand it as a 'chart viewer' which can be used in conjunction with the k-shoot mania editor.
 * Mouse-friendly UI
