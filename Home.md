@@ -1,10 +1,14 @@
 ## TODO list
 Things to do (or maybe not), generally ordered by priority
 
-* Investigate annoying OpenGL error log
-    * It does not happen often...
-    * Exact line: `OpenGL Error: 0000000000000502` (`GL_INVALID_OPERATION`)
-
+### Practice setup improvement
+Basically, rebrand it as a 'chart viewer' which can be used in conjunction with the k-shoot mania editor.
+* Mouse-friendly UI
+* Remove assumption that `mapTime >= 0` (a big bug)
+* Adjust/preview zoom parameters on-the-fly
+* Enable refreshing chart / lua script
+* Enable changing gameplay settings such as RAN&MIR
+* Presets for chart range
 
 ### Improve KSH support
 * Fix zoom values working differently from k-shoot mania
@@ -18,15 +22,6 @@ Things to do (or maybe not), generally ordered by priority
 Following is a list of suggestions _for the KSH spec_, and not for either USC, KSH, or the KSH editor.
 * Add `scroll_speed` and `center_split` to the spec
 * Add bezier curve defs for lasers and zoom variables (something like `bezier-a_laser-l=0.5`)
-
-### Practice setup improvement
-Basically, rebrand it as a 'chart viewer' which can be used in conjunction with the k-shoot mania editor.
-* Mouse-friendly UI
-* Remove assumption that `mapTime >= 0` (a big bug)
-* Adjust/preview zoom parameters on-the-fly
-* Enable refreshing chart / lua script
-* Enable changing gameplay settings such as RAN&MIR
-* Presets for chart range
 
 ### Settings improvement
 * Input preset for keyboard / controller
