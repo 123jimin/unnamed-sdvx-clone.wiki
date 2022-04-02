@@ -3,9 +3,6 @@ Things to do (or maybe not), generally ordered by priority
 
 * Investigate annoying OpenGL error log
 
-### Updater improvement
-* Investigate strange errors happening during updating and fix it.
-
 ### Improve KSH support
 * Fix zoom values working differently from k-shoot mania
 
