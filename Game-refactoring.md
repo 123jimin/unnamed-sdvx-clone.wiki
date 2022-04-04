@@ -33,7 +33,7 @@ I propose to refactor `Game.cpp`, with a method which can be done incrementally,
     - Optimally communication between different components are only done in `GameplayScene`, but there *might* be some exceptions.
     - Even in those exceptions, explictly specifying dependent components as `const Component&` function args is preferred.
         - e.g. defining `GameplayScene& m_gameplay` field for a component is frowned upon. It will encourage devs to write mangled code.
-        - Also, I specifically want for `PlaybackComponent` to work independently (as much as possible) of other components.
+        - Also, I specifically want for `PlaybackComponent` to work independent of other components (as much as possible).
     - Delegates will be extensively used to send 'signals' between components. (Any opinion on this?)
     - `PlaybackComponent`: Codes related to playback of the chart
         - Consider it as a `<video/>` for a chart.
