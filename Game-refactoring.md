@@ -24,12 +24,15 @@ I propose to refactor `Game.cpp`, with a method which can be done incrementally,
 
 ## Goal
 - Replace `Game` and `Game_Impl` with `Gameplay/GameplayScene`
-    - It will *not* use PImpl pattern, since I think that doing so will make the codebase more navigatable using the header file.
+    - PImpl pattern will *not* be used.
+        - I think that doing so will make the codebase more navigatable using the header file.
         - Instead, I believe that component-based structure will remove much of the implementation details in the header file.
     - I chose `-Scene` instead of current convention `-Screen`, since `-Screen` gives me impression that it's a GUI-related class.
+    - Put `.hpp` header files alongside `.cpp` files, *not* under `/include`.
 - `GameplayScene` consists of many components with different, mostly *orthogonal* functions. (Held by `std::unique_ptr`)
     - Optimally communication between different components are only done in `GameplayScene`, but there *might* be some exceptions.
     - Even in those exceptions, explictly specifying dependent components as `const Component&` function args is preferred.
+        - e.g. defining `GameplayScene& m_gameplay` field for a component is frowned upon. It will encourage devs to write mangled code.
     - Delegates will be extensively used to send 'signals' between components. (Any opinion on this?)
     - `PlaybackComponent`: Codes related to playback of the chart
         - Consider it as a `<video/>` for a chart.
@@ -37,16 +40,25 @@ I propose to refactor `Game.cpp`, with a method which can be done incrementally,
         - Example functions: `Render(...)`, `SetStart(...)`, `Pause()`, `Play()`, `GetCurrMapTime()`, `GetCurrMapObjects()`, ...
         - It **must not** manage player inputs / autoplay status / ... directly, but instead be fed by function arguments.
     - `InputComponent`: Codes related to input handling
-        - Don't think that it's necessary (putting it in `GameplayScene` is fine by me)
+        - It might not be necessary (putting those logics in `GameplayScene` is fine by me)
     - `ScoringComponent`: Codes related to gauge, score, and judgement management
         - Basically the old `Scoring`
     - `FGBGComponent`: for rendering foreground/background
     - `LuaComponent`
     - `DebugHUDComponent`
     - `MultiplayerComponent`, `ReplayComponent`, `PracticeComponent`, ...
+- Make new and refactored C++ code modern
+    - Use `std::array`, `std::vector` (or `Vector`?) for lists
+    - Use `std::unique_ptr`, `std::optional`, and references instead of raw pointers and bool flags.
+        - Don't think that a shared pointer is necessary (unless old code requires using it)
+    - Custom destructors must be as minimal as possible. Reduce usage of `new` and `delete` as much as possible.
 
 ### Non-goals
 - Implementing new features (it should be done separatly)
+- Refactoring with future plans in mind
+    - Premature refactoring almost always goes wrong.
+    - Refactor further *during* implementing new features.
+    - This refactoring will make those *further* refactorings easier.
 - Refactoring codes not directly related to `Game`
 - Renaming other `-Screen` classes into `-Scene` for now
 
