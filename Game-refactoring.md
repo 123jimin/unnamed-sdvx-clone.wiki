@@ -81,6 +81,7 @@ Separating each component will be done in a simple manner, which will reduce reg
 5. If a logical piece of code mainly deals with `m_fooComponent`, but it requires fields from some other external codes, then create a function that receives temporary arguments prefixed `TEMP_`. Deal with those arguments later.
 6. After all relevant fields are moved, improve the public interface of `FooComponent` such that all `TEMP_` usages can be removed.
 
+## Current progression
 ### `PlaybackComponent`
 - [ ] `m_hispeed`
 - [ ] `m_hideLane`
