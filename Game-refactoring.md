@@ -84,8 +84,12 @@ Separating each component will be done in a simple manner, which will reduce reg
 
 ## Current progression
 ### `PlaybackComponent`
-- [ ] `m_hispeed`
-- [ ] `m_hideLane`
+- [x] `m_hispeed`
+- [x] `cMod`
+- [x] `cModSpeed`
+- [x] `m_speedMod`
+- [x] `m_modSpeed`
+- [x] `m_hideLane`
 - [x] `m_beatmap`
 - [x] old `m_playback` (`m_beatmapPlayback`)
 - [x] `m_audioPlayback`
@@ -107,7 +111,7 @@ Separating each component will be done in a simple manner, which will reduce reg
 - [ ] `m_particleSystem`
 - [ ] `m_laserFollowEmitters`
 - [ ] `m_holdEmitters`
-- [ ] `m_showCover`
+- [x] `m_showCover`
 - [ ] `m_hiddenObjects`
 - [ ] `m_permanentlyHiddenObjects`
 - [x] `loader` for async-loading `Track`
