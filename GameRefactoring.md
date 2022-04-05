@@ -1,5 +1,7 @@
 The refactoring is currently being done under the `202204-game-refactor` branch.
 
+The scope of the refactoring is ones related to `Game` and `Game_Impl` class, not the entire game.
+
 ## Motivation
 Current `Game.cpp` is over 3500-LoC monolith code, including logics for Lua bidings, particle system, rendering, practice mode, multiplayer, and replays.
 LoC itself is not a significant problem here, but multiple hundreds-of-lines of functions with various purposes put in a large PImpl class makes the code confusing to navigate - at least for me who have seen the code for several years.
@@ -115,3 +117,25 @@ Separating each component will be done in a simple manner, which will reduce reg
 - [ ] `m_hiddenObjects`
 - [ ] `m_permanentlyHiddenObjects`
 - [x] `loader` for async-loading `Track`
+
+## Tests
+- [ ] Normal gameplay
+- [ ] Autoplay
+    - [ ] Normal play
+    - [ ] Pause
+    - [ ] Skip forward/backwards
+- [ ] Speed changes
+    - [ ] XMod
+    - [ ] MMod
+    - [ ] CMod
+    - [ ] Mod changes mid play
+- [ ] Multiplayer
+- [ ] Practice mode
+    - [ ] Chart scrolling and navigation
+    - [ ] Play once
+    - [ ] Play with missions
+    - [ ] Play with "max # of measures to rewind" option
+    - [ ] Play with speed-increase modifiers
+- [ ] Challenge
+- [ ] Replay
+- [ ] Debug HUD
