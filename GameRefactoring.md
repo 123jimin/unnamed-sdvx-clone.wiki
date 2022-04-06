@@ -103,9 +103,9 @@ Separating each component will be done in a simple manner, which will reduce reg
 - [ ] `m_currentTiming`
 - [x] `m_fxVolume`
 - [x] `m_slamVolume`
-- [ ] `m_slamSample`
-- [ ] `m_clickSamples`
-- [ ] `m_fxSamples`
+- [x] `m_slamSample`
+- [x] `m_clickSamples`
+- [x] `m_fxSamples`
 - [x] `m_rollIntensity`
 - [x] `m_manualTiltEnabled`
 - [ ] `particleMaterial`
