@@ -114,8 +114,8 @@ Separating each component will be done in a simple manner, which will reduce reg
 - [x] `m_laserFollowEmitters`
 - [x] `m_holdEmitters`
 - [x] `m_showCover`
-- [ ] `m_hiddenObjects`
-- [ ] `m_permanentlyHiddenObjects`
+- [x] `m_hiddenObjects`
+- [x] `m_permanentlyHiddenObjects`
 - [x] `loader` for async-loading `Track`
 
 ## Tests
