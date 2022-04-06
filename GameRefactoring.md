@@ -108,11 +108,11 @@ Separating each component will be done in a simple manner, which will reduce reg
 - [x] `m_fxSamples`
 - [x] `m_rollIntensity`
 - [x] `m_manualTiltEnabled`
-- [ ] `particleMaterial`
-- [ ] `basicParticleTexture`
-- [ ] `m_particleSystem`
-- [ ] `m_laserFollowEmitters`
-- [ ] `m_holdEmitters`
+- [x] `particleMaterial`
+- [x] `basicParticleTexture`
+- [x] `m_particleSystem`
+- [x] `m_laserFollowEmitters`
+- [x] `m_holdEmitters`
 - [x] `m_showCover`
 - [ ] `m_hiddenObjects`
 - [ ] `m_permanentlyHiddenObjects`
