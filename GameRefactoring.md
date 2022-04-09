@@ -97,10 +97,10 @@ Separating each component will be done in a simple manner, which will reduce reg
 - [x] `m_audioPlayback`
 - [x] combined audio offset
 - [x] `m_track`
-- [ ] `m_lastMapTime`
-- [ ] `m_endTime`
+- [x] `m_lastMapTime`
+- [x] `m_endTime`
 - [x] `m_camera`
-- [ ] `m_currentTiming`
+- [x] `m_currentTiming`
 - [x] `m_fxVolume`
 - [x] `m_slamVolume`
 - [x] `m_slamSample`
@@ -117,6 +117,8 @@ Separating each component will be done in a simple manner, which will reduce reg
 - [x] `m_hiddenObjects`
 - [x] `m_permanentlyHiddenObjects`
 - [x] `loader` for async-loading `Track`
+
+`Game.cpp` still looks kinda messy and the API needs to be improved.
 
 ## Tests
 - [ ] Normal gameplay
